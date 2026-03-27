@@ -1,0 +1,27 @@
+body {
+    background: linear-gradient(rgb(0, 204, 255)0%, blue 40%, rgb(6, 205, 255)100%)
+}
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 120px;
+}
+.profileImage {
+    width: 200px;
+}
+.profile h2 {
+    color: white;
+}
+.profile h5 {
+    color: white;
+    transform: translateY(-10px)
+}
+.profile p {
+    color: white;
+}
+.biodata {
+    background: linear-gradient(rgb(255, 255, 255)0%, rgb(99, 226, 255) 40%, rgb(122, 195, 255)100%);
+    margin-bottom: 30px;
+}
